@@ -1,0 +1,6 @@
+{
+  "name": "Jollibee Flutter Food Menu",
+  "description": "Interactive Jollibee food menu application featuring Flutter Material Design layout, food categories, featured items, order SnackBars, contact AlertDialogs, and Flutter Dart code exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
